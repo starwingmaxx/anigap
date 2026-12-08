@@ -1,0 +1,42 @@
+{
+  "season": "Fall 2026",
+  "updated": "2026-12-05",
+  "sources": {
+    "ac": {
+      "name": "Anime Corner", "week": 9, "window": 20,
+      "from": "2026-11-27", "to": "2026-12-04", "published": "2026-12-04",
+      "url": "https://animecorner.me/fall-2026-anime-rankings-week-9/",
+      "historyUrl": "https://animecorner.me/polls/rankings/anime-of-the-week/fall-2026",
+      "previousUrl": "https://animecorner.me/fall-2026-anime-rankings-week-8/"
+    },
+    "at": {
+      "name": "Anime Trending", "week": 8, "window": 10,
+      "from": "2026-11-22", "to": "2026-11-29", "published": "2026-11-29",
+      "url": "https://www.facebook.com/Anitrendz/posts/pfbid02aPr1xUEo4o6v155bGUF53ovcSu2EP8z5S2cgN1dWhgCkFiWA5wkFCpHw5h9HePhul"
+    }
+  },
+  "titles": [
+    {"id":"blue-box","title":"Blue Box Season 2","ac":1,"at":9,"votes":9.06,"acPrevious":5,"atEntry":"Re-entry","note":"Blue Box climbed from fifth to its first Anime Corner win this season, gaining 5.81 percentage points, while it re-entered Anime Trending at ninth."},
+    {"id":"firefly-wedding","title":"Firefly Wedding","ac":2,"at":7,"votes":8.67,"acPrevious":3,"atPrevious":5,"note":"Firefly Wedding made Anime Corner’s top three for the eighth week running and placed seventh on Anime Trending."},
+    {"id":"steel-ball-run","title":"STEEL BALL RUN JoJo's Bizarre Adventure 2nd-3rd STAGE","ac":3,"votes":6.57,"acPrevious":2,"note":"STEEL BALL RUN stayed in Anime Corner’s top three and was outside Anime Trending’s published top ten."},
+    {"id":"fool-night","title":"Fool Night","ac":4,"votes":4.63,"acEntry":"New","note":"Fool Night debuted at fourth on Anime Corner and was outside Anime Trending’s published top ten."},
+    {"id":"apothecary-diaries","title":"The Apothecary Diaries Season 3","ac":5,"at":2,"votes":3.99,"acPrevious":4,"note":"Both sources placed The Apothecary Diaries in their top five, with Anime Trending ranking it three places higher."},
+    {"id":"black-clover","title":"Black Clover Season 2","ac":6,"at":8,"votes":3.19,"acPrevious":6,"atPrevious":6,"note":"Black Clover landed within two places across the two charts."},
+    {"id":"ramparts-of-ice","title":"The Ramparts of Ice Season 2","ac":7,"at":3,"votes":3.16,"acPrevious":7,"atPrevious":4,"note":"The Ramparts of Ice reached third on Anime Trending and held seventh on Anime Corner."},
+    {"id":"love-potion","title":"I'm a Witch Who's Crush Requested a Love Potion","alias":"Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion!","ac":8,"at":4,"votes":2.77,"acPrevious":9,"atEntry":"Re-entry","note":"The series re-entered Anime Trending at fourth, four places ahead of its Anime Corner rank."},
+    {"id":"ranma","title":"Ranma ½ (2024) Season 3","ac":9,"at":1,"votes":2.63,"acPrevious":8,"atPrevious":1,"note":"Ranma held first on Anime Trending for a sixth straight week while placing ninth on Anime Corner."},
+    {"id":"dark-side-item","title":"A Certain Dark Side's Item","ac":10,"votes":2.35,"acPrevious":17},
+    {"id":"magical-girl","title":"Magical Girl Raising Project Restart","alias":"Mahou Shoujo Ikusei Keikaku: Restart","ac":11,"at":5,"votes":2.33,"acPrevious":11,"atPrevious":9,"note":"Magical Girl Raising Project Restart moved up to fifth on Anime Trending and held eleventh on Anime Corner."},
+    {"id":"tokyo-revengers","title":"Tokyo Revengers: War of the Three Titan Arc","ac":12,"votes":1.66,"acPrevious":13},
+    {"id":"reincarnated-sword","title":"Reincarnated as a Sword Season 2","ac":13,"votes":1.63,"acPrevious":10},
+    {"id":"wild-last-boss","title":"A Wild Last Boss Appeared! Season 2","ac":14,"votes":1.61,"acPrevious":14},
+    {"id":"chitose","title":"Chitose Is in the Ramune Bottle Part 2","ac":15,"votes":1.58,"acPrevious":20},
+    {"id":"overgeared","title":"Overgeared","ac":16,"votes":1.55,"acPrevious":12},
+    {"id":"space-mercenary","title":"Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!","ac":17,"votes":1.52,"acPrevious":22},
+    {"id":"satou-san","title":"Shiotaiou no Satou-san ga Ore ni dake Amai","ac":18,"votes":1.50,"acPrevious":19},
+    {"id":"yozakura-family","title":"Mission: Yozakura Family Season 2 Part 2","ac":19,"votes":1.47,"acPrevious":15},
+    {"id":"romelia","title":"Romelia War Chronicle","ac":20,"votes":1.44,"acPrevious":26},
+    {"id":"rayearth","title":"Magic Knight Rayearth (2026)","ac":24,"at":6,"atPrevious":3,"note":"Rayearth made Anime Trending’s top ten at sixth but landed twenty-fourth on Anime Corner, an 18-place split."},
+    {"id":"student-council","title":"Even the Student Council Has Its Holes!","at":10,"acPrevious":1,"atEntry":"Re-entry","note":"The previous Anime Corner winner was absent from its Week 9 list and re-entered Anime Trending at tenth."}
+  ]
+}

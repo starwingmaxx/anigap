@@ -1,0 +1,19 @@
+{
+  "name": "anigap",
+  "spa_fallback": "/index.html",
+  "deploy": {
+    "install": "npm install --prefix app",
+    "build": "npm run build --prefix app",
+    "output_directory": "app/dist"
+  },
+  "backend": {
+    "auth": {
+      "appName": "AniGap",
+      "emailAndPassword": { "enabled": true }
+    }
+  },
+  "env": {
+    "production": {},
+    "preview": {}
+  }
+}

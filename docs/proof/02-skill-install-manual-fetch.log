@@ -1,0 +1,18 @@
+=== aws-amplify skill install (manual fetch, API-identical to add-skill) ===
+date: 2026-12-08T00:13:38Z
+endpoint: https://agent-toolkit.us-east-1.api.aws
+latest version: v3
+metadata saved: /tmp/skill-meta.json
+files listed: 99
+installed OK: 99, failed: 0
+=== installed tree ===
+/home/hatch/.codex/skills/aws-amplify/SKILL.md
+/home/hatch/.codex/skills/aws-amplify/references/access-control.md
+/home/hatch/.codex/skills/aws-amplify/references/agent-workflows.md
+/home/hatch/.codex/skills/aws-amplify/references/backend-add.md
+/home/hatch/.codex/skills/aws-amplify/references/backend-auth-config.md
+/home/hatch/.codex/skills/aws-amplify/references/backend-auth-data-api.md
+/home/hatch/.codex/skills/aws-amplify/references/backend-auth-email-templates.md
+/home/hatch/.codex/skills/aws-amplify/references/backend-auth-grants-rls.md
+99
+=== done ===
